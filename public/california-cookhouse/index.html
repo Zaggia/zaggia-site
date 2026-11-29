@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>California Cookhouse — the real west coast food a Roma</title>
+  <meta name="description" content="Il primo fast casual di cucina californiana a Roma: burgers di manzo grass fed, poke bowls, tacos e burritos. Dal 2018 a Montesacro, Mazzini, Pigneto e San Paolo.">
+  <meta name="theme-color" content="#d42027">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:title" content="California Cookhouse — the real west coast food">
+  <meta property="og:description" content="Burgers, poke bowls, tacos e burritos dal 2018. Quattro sedi a Roma.">
+  <meta property="og:image" content="img/double-smash.webp">
+  <link rel="icon" type="image/png" href="img/palma.png">
+  <link rel="apple-touch-icon" href="img/palma.png">
+  <link rel="preload" href="vendor/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="vendor/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="vendor/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="img/c-hero-classic.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip" href="#main">Vai al contenuto</a>
+
+  <!-- LOADER: il burger si compone a strati, poi le fasce curve svelano la pagina -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-band band-pink"></div>
+    <div class="loader-band band-sun"></div>
+    <div class="loader-band band-red">
+      <div class="loader-inner">
+        <svg class="loader-burger" viewBox="0 0 200 170" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+          <g class="lb lb-bottom"><path d="M30 128h140a8 8 0 0 1 8 8v2a24 24 0 0 1-24 24H46a24 24 0 0 1-24-24v-2a8 8 0 0 1 8-8z"/></g>
+          <g class="lb lb-patty"><rect x="24" y="102" width="152" height="22" rx="11"/><path d="M48 113h10M80 112h14M118 114h10M146 112h8"/></g>
+          <g class="lb lb-cheese"><path d="M22 96h156l-16 10-8 12-8-12-14 8-10-8H66l-8 14-8-14-14 4z"/></g>
+          <g class="lb lb-lettuce"><path d="M20 90q10-12 20 0t20 0 20 0 20 0 20 0 20 0 20 0 20 0"/></g>
+          <g class="lb lb-top"><path d="M28 78c0-40 40-58 72-58s72 18 72 58a6 6 0 0 1-6 6H34a6 6 0 0 1-6-6z"/><path d="M70 44l6-3M98 34l6 1M126 46l5 3M86 60l6-2M114 62l6 2M146 64l4 4M56 64l5-3"/></g>
+        </svg>
+        <p class="loader-status" aria-live="off">Sforniamo i bun…</p>
+      </div>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header" id="top">
+    <a class="brand" href="#main" aria-label="California Cookhouse, torna all'inizio"><span class="logo-mask"></span></a>
+    <nav class="header-actions" aria-label="Azioni rapide">
+      <a class="pill pill-red" href="https://ordina.californiacookhouse.com" target="_blank" rel="noopener">Ordina ora</a>
+      <button class="pill pill-line" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
+        <span class="pill-label">Menu</span>
+        <span class="burger-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="nav-panel" id="nav-panel" hidden>
+    <div class="nav-wave" aria-hidden="true"></div>
+    <nav aria-label="Navigazione principale">
+      <ol class="nav-list">
+        <li><a href="#storia"><span>01</span>La storia</a></li>
+        <li><a href="#filosofia"><span>02</span>Filosofia</a></li>
+        <li><a href="#carne"><span>03</span>La nostra carne</a></li>
+        <li><a href="#menu"><span>04</span>Menu</a></li>
+        <li><a href="#vegan"><span>05</span>Vegan</a></li>
+        <li><a href="#sedi"><span>06</span>Sedi e orari</a></li>
+        <li><a href="#ordina"><span>07</span>Ordina e app</a></li>
+        <li><a href="#lavora"><span>08</span>Lavora con noi</a></li>
+      </ol>
+    </nav>
+    <div class="nav-foot">
+      <a href="tel:+390642990124">06 42990124</a>
+      <a href="https://www.instagram.com/californiacookhouse/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/californiacookhouse/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.tiktok.com/@californiacookhouse" target="_blank" rel="noopener">TikTok</a>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 class="hero-title display" id="hero-title">
+        <span class="sr-only">California Cookhouse: </span>
+        <span class="hero-line hl-1"><span class="split">west coast</span></span>
+        <span class="hero-line hl-2"><span class="split">food</span></span>
+      </h1>
+      <span class="sticker sticker-red hs-1">the real</span>
+      <span class="sticker sticker-white hs-2">since 2018</span>
+
+      <figure class="hero-food">
+        <img src="img/c-hero-classic.webp" width="660" height="504" alt="Il Classic di California Cookhouse: manzo grass fed, cheddar, pomodoro e lattuga" fetchpriority="high">
+        <figcaption class="sr-only">Classic burger</figcaption>
+        <div class="hand-note hn-1" aria-hidden="true">
+          <span>226 gr grass fed</span>
+          <svg viewBox="0 0 90 70"><path d="M84 6C60 8 34 22 22 56M10 42l11 16 15-9"/></svg>
+        </div>
+        <div class="hand-note hn-2" aria-hidden="true">
+          <span>classic</span>
+          <svg viewBox="0 0 90 70"><path d="M6 6c24 2 50 16 62 50M54 49l14 9 5-17"/></svg>
+        </div>
+      </figure>
+      <img class="hero-side hero-burrito" src="img/c-burrito-kfcali.webp" width="640" height="492" alt="" data-speed="0.18">
+      <img class="hero-side hero-tacos" src="img/c-tacos-trio.webp" width="491" height="442" alt="" data-speed="0.28">
+      <img class="hero-stamp" src="img/stamp-grass-fed.webp" width="900" height="574" alt="100% Grass Fed Beef California Cookhouse">
+
+      <div class="hero-foot">
+        <p>Il primo fast casual di cucina californiana a Roma.</p>
+        <p class="hero-cats">Burgers / Poke Bowls / Tacos / Burritos</p>
+      </div>
+      <a class="scroll-cue" href="#storia" aria-label="Scorri alla storia">
+        <svg viewBox="0 0 24 40" aria-hidden="true"><rect x="2" y="2" width="20" height="36" rx="10"/><circle cx="12" cy="12" r="3"/></svg>
+      </a>
+    </section>
+
+    <!-- WAVE MARQUEE -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="waves waves-top"></div>
+      <div class="marquee" data-marquee>
+        <div class="marquee-track">
+          <span>Burgers</span><img src="img/palma.png" alt=""><span>Poke Bowls</span><img src="img/palma.png" alt=""><span>Tacos</span><img src="img/palma.png" alt=""><span>Burritos</span><img src="img/palma.png" alt="">
+          <span>Burgers</span><img src="img/palma.png" alt=""><span>Poke Bowls</span><img src="img/palma.png" alt=""><span>Tacos</span><img src="img/palma.png" alt=""><span>Burritos</span><img src="img/palma.png" alt="">
+        </div>
+      </div>
+      <div class="waves waves-bottom"></div>
+    </div>
+
+    <!-- STORIA -->
+    <section class="story" id="storia" aria-labelledby="storia-title">
+      <div class="wrap story-head">
+        <span class="sticker sticker-red tilt-l reveal-pop">Dal 2018</span>
+        <h2 class="display h-xl outline reveal-lines" id="storia-title">California <br>without jet lag</h2>
+        <p class="lead reveal-up">Classe 1986, nato a Lecco, Matteo Castagna ha vissuto cinque anni a San Diego. Tornato a Roma, nel 2018 apre a Montesacro il primo California Cookhouse; nel 2021 arriva Prati, poi il Pigneto e San Paolo.</p>
+        <a class="pill pill-red pill-lg reveal-up" href="#menu">Scopri il menu</a>
+      </div>
+
+      <div class="cards-fan" data-fan>
+        <figure class="fan-card">
+          <img src="img/pigneto-sala.webp" width="1400" height="1057" alt="La sala del Pigneto con il murale California Cookhouse e gli sgabelli rossi" loading="lazy">
+          <figcaption>Pigneto</figcaption>
+        </figure>
+        <figure class="fan-card">
+          <img src="img/matteo-castagna.webp" width="1400" height="933" alt="Matteo Castagna, fondatore di California Cookhouse, davanti al murale" loading="lazy">
+          <figcaption>Matteo Castagna</figcaption>
+        </figure>
+        <figure class="fan-card">
+          <img src="img/loc-mazzini.webp" width="1400" height="1229" alt="Il bancone di Viale Mazzini con la scritta California without jet lag" loading="lazy">
+          <figcaption>Mazzini</figcaption>
+        </figure>
+      </div>
+
+      <figure class="quote wrap reveal-up">
+        <blockquote>
+          <p>“Dopo aver vissuto a lungo in California mi sono reso conto delle potenzialità che c'erano in Italia e della richiesta su hamburger, burritos, tacos e bowl.”</p>
+        </blockquote>
+        <figcaption><span class="hand">Matteo Castagna</span> fondatore</figcaption>
+      </figure>
+    </section>
+
+    <!-- FILOSOFIA -->
+    <section class="philosophy" id="filosofia" aria-labelledby="filosofia-title">
+      <svg class="edge edge-top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120V70C180 10 360 0 540 40s360 80 540 40 270-60 360-50v90z"/></svg>
+      <div class="wrap philo-head">
+        <span class="sticker sticker-white tilt-r reveal-pop">Fast casual</span>
+        <h2 class="display h-xl reveal-lines" id="filosofia-title">California <br>state of mind</h2>
+        <p class="lead reveal-up">“Una formula intermedia, con il servizio rapido e i prezzi di un fast food, e la qualità superiore di un ristorante, in cui l'attenzione principale è alla materia prima, proposta senza una grossa trasformazione.”</p>
+      </div>
+
+      <div class="philo-stage">
+        <ul class="pillars pillars-l">
+          <li class="pillar"><strong>Carne</strong> selezionata e macinata direttamente nel laboratorio</li>
+          <li class="pillar"><strong>Salse</strong> homemade</li>
+          <li class="pillar"><strong>Packaging</strong> totalmente ecosostenibile</li>
+        </ul>
+        <figure class="philo-food">
+          <img src="img/c-burger-double-double.webp" width="597" height="400" alt="Il Double Double: due burger da 150 gr di manzo grass fed con doppio cheddar" loading="lazy">
+        </figure>
+        <ul class="pillars pillars-r">
+          <li class="pillar"><strong>Verdura</strong> lavorata fresca ogni mattina</li>
+          <li class="pillar"><strong>Pane</strong> stile bun americano, sfornato ogni giorno</li>
+          <li class="pillar"><strong>Per tutti</strong> senza glutine, vegani, vegetariani, healthy o golosi</li>
+        </ul>
+      </div>
+
+      <dl class="stats wrap">
+        <div><dt>Sedi a Roma</dt><dd data-count="4">4</dd></div>
+        <div><dt>Coperti per locale, fra interno ed esterno</dt><dd>~<span data-count="40">40</span></dd></div>
+        <div><dt>Dal</dt><dd data-count="2018">2018</dd></div>
+      </dl>
+    </section>
+
+    <!-- FOTO A TUTTO SCHERMO -->
+    <section class="bleed" aria-label="Think bigger">
+      <div class="bleed-frame">
+        <img src="img/double-smash.webp" width="2000" height="1333" alt="Un doppio burger con cheddar fuso, cetriolini e cipolla" loading="lazy">
+        <div class="bleed-copy">
+          <p class="display">Think bigger</p>
+          <p class="bleed-sub">150 gr di manzo extra +5,50€</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- LA NOSTRA CARNE -->
+    <section class="meat" id="carne" aria-labelledby="carne-title">
+      <div class="meat-head wrap">
+        <span class="sticker sticker-red tilt-l reveal-pop">100% grass fed beef</span>
+        <h2 class="display h-xl outline reveal-lines" id="carne-title">Più sana, <br>più buona</h2>
+        <p class="lead reveal-up">Hamburger da 120, 226 e 346 gr con carne di manzo 100% selezionata e lavorata nel nostro laboratorio. Medaglia d'argento al World Steak Challenge 2024 e 2025.</p>
+        <img class="fly f-1" src="img/c-onion-rings.webp" width="619" height="530" alt="" data-speed="-0.35" data-rot="40" loading="lazy">
+        <img class="fly f-2" src="img/c-falafel.webp" width="592" height="516" alt="" data-speed="0.25" data-rot="-30" loading="lazy">
+        <img class="fly f-3" src="img/c-fries.webp" width="633" height="618" alt="" data-speed="-0.2" data-rot="-25" loading="lazy">
+        <img class="fly f-4" src="img/c-chili-cheese.webp" width="602" height="564" alt="" data-speed="0.4" data-rot="30" loading="lazy">
+      </div>
+
+      <div class="meat-grid wrap">
+        <article class="meat-card mc-1 reveal-up">
+          <h3>Origine</h3>
+          <p>La Duchessa di Wolf nasce nel 2018 dal progetto di ricerca The Wolf Italian Food, dedicato alla selezione di razze bovine autoctone italiane allevate al pascolo e in piena libertà. Gli animali vivono immersi nella natura delle colline siciliane e si nutrono delle erbe del territorio.</p>
+        </article>
+        <article class="meat-card mc-2 reveal-up">
+          <h3>Lavorazione</h3>
+          <p>La nostra carne viene selezionata con cura, macinata ogni giorno e subito abbattuta per garantire freschezza e sicurezza. Ogni hamburger è poi cucinato al momento.</p>
+        </article>
+        <article class="meat-card mc-3 reveal-up">
+          <h3>Qualità</h3>
+          <p>Il grasso è ricco di betacarotene, vitamina E, antiossidanti e di una parte maggiore di grassi insaturi, come Omega 3 e Omega 6: una carne più salutare rispetto a quella degli allevamenti intensivi.</p>
+        </article>
+        <article class="meat-card mc-4 reveal-up">
+          <h3>Gusto</h3>
+          <p>Un sapore nobile e unico: durante la cottura il grasso cremoso si scioglie lentamente, liberando un profumo avvolgente e un gusto pieno e genuino.</p>
+        </article>
+        <figure class="meat-photo mp-1 reveal-up">
+          <img src="img/carne-pressa.webp" width="900" height="1600" alt="Un hamburger di manzo appena pressato" loading="lazy">
+        </figure>
+        <figure class="meat-photo mp-2 reveal-up">
+          <img src="img/carne-taglio.webp" width="900" height="1600" alt="Un taglio di manzo grass fed La Duchessa di Wolf" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="medals wrap">
+        <img src="img/stamp-world-steak-challenge.webp" width="420" height="419" alt="World Steak Challenge 2025, Silver Medal Winner" loading="lazy">
+        <img src="img/logo-duchessa-di-wolf.webp" width="420" height="422" alt="Duchessa di Wolf, nobile selvatica" loading="lazy">
+        <img src="img/stamp-grass-fed.webp" width="900" height="574" alt="100% Grass Fed Beef" loading="lazy">
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu" id="menu" aria-labelledby="menu-title">
+      <div class="waves waves-top" aria-hidden="true"></div>
+      <div class="menu-head wrap">
+        <span class="sticker sticker-red tilt-r reveal-pop">Aprile 2026</span>
+        <h2 class="display h-xl reveal-lines" id="menu-title">Il menu</h2>
+        <p class="lead reveal-up">Burgers, poke bowls, tacos e burritos: in ogni sezione anche ricette plant based e opzioni senza glutine.</p>
+      </div>
+
+      <div class="menu-tabs-wrap">
+        <div class="menu-tabs" role="tablist" aria-label="Categorie del menu" id="menu-tabs"></div>
+      </div>
+
+      <div class="menu-body wrap">
+        <div class="menu-visual" aria-hidden="true">
+          <div class="menu-visual-disc"></div>
+          <img id="menu-visual-img" src="img/c-avocado-bun.webp" alt="">
+          <span class="hand menu-visual-note" id="menu-visual-note"></span>
+        </div>
+        <div class="menu-panel" id="menu-panel" role="tabpanel" tabindex="0"></div>
+      </div>
+
+      <div class="menu-legend wrap">
+        <ul class="legend">
+          <li><span class="tag tag-veg">V</span> Vegetariano</li>
+          <li><span class="tag tag-gf">GF</span> Senza glutine: preparati senza ingredienti contenenti glutine in laboratorio non dedicato. Possibile contaminazione.</li>
+          <li><span class="tag tag-hot">🌶</span> Piccante</li>
+        </ul>
+        <details class="allergens">
+          <summary>Allergeni</summary>
+          <p>Lista degli allergeni segnalati nel menu:</p>
+          <ol id="allergen-list"></ol>
+          <p>Tutti i prodotti fritti sono cotti in olio di arachide. Le nostre carni sono selezionate fresche e sottoposte ad abbattimento rapido per garantire la sicurezza alimentare, come previsto dal piano HACCP.</p>
+          <p><strong>Per qualsiasi informazione su sostanze e allergeni è possibile chiedere al personale in servizio.</strong></p>
+        </details>
+        <div class="menu-links">
+          <a class="pill pill-red" href="https://www.californiacookhouse.com/menu.pdf" target="_blank" rel="noopener">Menu completo (PDF)</a>
+          <a class="pill pill-line" href="https://www.californiacookhouse.com/menuENG.pdf" target="_blank" rel="noopener">English menu (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PULLED PORK MANIA -->
+    <div class="pp-band" aria-label="Pulled Pork Mania">
+      <svg class="edge edge-top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120V60C240 0 480 0 720 50s480 70 720 10v60z"/></svg>
+      <div class="marquee marquee-pp" data-marquee data-dir="-1" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Pulled Pork Mania</span><img src="img/c-pp-burger.webp" alt=""><span>It's back, baby</span><img src="img/c-pp-fries.webp" alt="">
+          <span>Pulled Pork Mania</span><img src="img/c-pp-burrito.webp" alt=""><span>It's back, baby</span><img src="img/c-pp-quesadillas.webp" alt="">
+        </div>
+      </div>
+      <p class="pp-cta"><a class="pill pill-ink" href="#menu" data-open-cat="pulled-pork">Pork fries, quesadillas, burger e burrito</a></p>
+    </div>
+
+    <!-- VEGAN -->
+    <section class="vegan" id="vegan" aria-labelledby="vegan-title">
+      <svg class="edge edge-top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120V40c200 50 420 70 720 30s520-60 720-20v70z"/></svg>
+      <div class="wrap vegan-inner">
+        <div class="vegan-copy">
+          <img class="vegan-badge" src="img/badge-vegetarian-friendly.webp" width="360" height="361" alt="Vegetarian friendly" loading="lazy">
+          <h2 class="display h-xl reveal-lines" id="vegan-title">Vegan menu</h2>
+          <ul class="vegan-points">
+            <li class="reveal-up"><strong>Sapori autentici, ingredienti vegetali:</strong> ogni piatto nasce da una selezione attenta di materie prime naturali, per un'esperienza di gusto completa e consapevole.</li>
+            <li class="reveal-up"><strong>Creatività vegetale:</strong> lasciati sorprendere da combinazioni nuove, pensate per chi cerca equilibrio, gusto e varietà.</li>
+            <li class="reveal-up"><strong>Zero compromessi, solo gusto:</strong> il nostro menu vegano unisce piacere e semplicità, con ricette curate nei dettagli.</li>
+            <li class="reveal-up"><strong>Un viaggio nei sapori plant-based:</strong> proposte fresche, stagionali e ricche di carattere, pensate per chi ama mangiare bene.</li>
+          </ul>
+          <p class="vegan-note reveal-up">In ogni sezione del menu c'è una selezione di ricette plant based: burger Beyond, kebab vegano, falafel di ceci e hummus.</p>
+          <a class="pill pill-white pill-lg reveal-up" href="#menu" data-open-cat="vegetarians">Vedi i Vegetarians</a>
+        </div>
+        <div class="vegan-stack" aria-hidden="true">
+          <img class="vs vs-1" src="img/c-burger-beyond.webp" width="622" height="354" alt="" loading="lazy" data-speed="-0.12">
+          <img class="vs vs-2" src="img/c-burrito-holy-veg.webp" width="640" height="314" alt="" loading="lazy" data-speed="0.1">
+          <img class="vs vs-3" src="img/c-taco-said.webp" width="426" height="391" alt="" loading="lazy" data-speed="-0.22">
+          <img class="vs vs-4" src="img/c-burger-veggie.webp" width="609" height="368" alt="" loading="lazy" data-speed="0.18">
+          <span class="hand vn-1">beyond</span>
+          <span class="hand vn-2">holy-veg</span>
+          <span class="hand vn-3">said</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEDI -->
+    <section class="places" id="sedi" aria-labelledby="sedi-title">
+      <svg class="edge edge-top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120V70c160-50 400-70 640-30s520 60 800 0v80z"/></svg>
+      <div class="wrap places-head">
+        <span class="sticker sticker-red tilt-l reveal-pop">Take away · Delivery</span>
+        <h2 class="display h-xl outline reveal-lines" id="sedi-title">Quattro sedi <br>a Roma</h2>
+        <p class="lead reveal-up">Murales di artisti locali, arredi e colori in stile Venice Beach. Puoi prenotare il ritiro senza attesa tutti i giorni a pranzo e cena; la consegna a domicilio è attiva la sera.</p>
+      </div>
+
+      <div class="route" data-route>
+        <svg class="route-svg" viewBox="0 0 1200 1400" preserveAspectRatio="none" aria-hidden="true">
+          <path class="route-path" d="M600 0C600 120 180 140 210 330S980 420 960 640 230 760 250 960s700 160 690 440"/>
+        </svg>
+        <img class="route-palm" src="img/palma.png" alt="" aria-hidden="true">
+        <div class="places-list" id="places-list"></div>
+      </div>
+
+      <div class="delivery wrap reveal-up">
+        <h3 class="display">Info delivery</h3>
+        <ul>
+          <li>Consegna tutti i giorni 19:15–22:30, venerdì e sabato 19:15–23:30 (San Paolo: dalla domenica al giovedì 19:15–22:30, venerdì e sabato 19:15–23:30).</li>
+          <li>Ordine minimo 15€ (San Paolo 21,50€). Costo di consegna 3,5€.</li>
+          <li>Copriamo un raggio di 4 km via strada da ogni sede: se sei fuori dal raggio ma nelle vicinanze, chiamaci e proveremo a raggiungerti.</li>
+          <li>Al momento possiamo accettare solo pagamenti in contanti.</li>
+          <li>Ci riserviamo un ritardo o un anticipo di 30 minuti dall'orario di consegna.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ORDINA / APP -->
+    <section class="order" id="ordina" aria-labelledby="ordina-title">
+      <div class="wrap order-inner">
+        <div class="order-copy">
+          <span class="sticker sticker-red tilt-r reveal-pop">California Wallet</span>
+          <h2 class="display h-lg outline reveal-lines" id="ordina-title">Ordina sul sito o con la nostra app e spendi meno</h2>
+          <p class="lead reveal-up">Puoi risparmiare i costi di commissione delle piattaforme di delivery e raccogliere punti per approfittare di sconti e offerte. Con l'app ordini anche per l'asporto, a pranzo e a cena.</p>
+          <div class="order-ctas reveal-up">
+            <a class="pill pill-red pill-lg" href="https://ordina.californiacookhouse.com" target="_blank" rel="noopener">Ordina online</a>
+            <a class="store" href="https://apps.apple.com/it/app/california-cookhouse/id1557287878" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.3.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.8-1.1-2.8-4.2zM14 5.3c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>
+              <span><small>Scarica su</small>App Store</span>
+            </a>
+            <a class="store" href="https://play.google.com/store/apps/details?id=com.ottimis.mobee.cookhouse" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 1.8 13.3 12l-9.7 10.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2zm10.7 11.3 2.6 2.7-11.4 6.6 8.8-9.3zm3.8-3.9 2.9 1.7c.9.5.9 1.8 0 2.3l-2.9 1.7-2.9-3 2.9-2.7zM5.5 1.6l11.4 6.6-2.6 2.7-8.8-9.3z"/></svg>
+              <span><small>Disponibile su</small>Google Play</span>
+            </a>
+          </div>
+        </div>
+        <figure class="order-visual reveal-up">
+          <img src="img/app.webp" width="1000" height="834" alt="L'app California Cookhouse: home con i più amati e scheda della poke Black Buddha" loading="lazy">
+          <span class="hand order-note">“California without jet lag”</span>
+        </figure>
+      </div>
+    </section>
+
+    <!-- RECENSIONI -->
+    <section class="reviews" id="recensioni" aria-labelledby="recensioni-title">
+      <svg class="edge edge-top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120V50c260 60 520 70 760 30S1240 0 1440 40v80z"/></svg>
+      <div class="wrap reviews-head">
+        <h2 class="display h-lg reveal-lines" id="recensioni-title">Dicono di noi</h2>
+        <ul class="ratings reveal-up">
+          <li><b>4,6/5</b><span>Google</span></li>
+          <li><b>4,5/5</b><span>Tripadvisor</span></li>
+          <li><b>5/5</b><span>Facebook</span></li>
+          <li><b>4,7/5</b><span>Deliveroo</span></li>
+          <li><b>4,8/5</b><span>Uber Eats</span></li>
+          <li><b>97%</b><span>Glovo</span></li>
+          <li><b>5,5/6</b><span>Just Eat</span></li>
+        </ul>
+        <p class="ratings-note">Valutazioni riportate sul sito ufficiale · Tripadvisor Travelers' Choice 2022 · Consigliato da Restaurant Guru 2023</p>
+      </div>
+      <div class="marquee marquee-reviews" data-marquee data-speed="0.6">
+        <div class="marquee-track">
+          <figure class="review"><figcaption>In California!</figcaption><blockquote>In visita a nord di Roma abbiamo incontrato questo ristorante take away. Abbiamo deciso di scrivere questa recensione perché stupiti dalla qualità del cibo proposta. Abbiamo vissuto in California e mai avevamo trovato altrove i suoi piatti.</blockquote></figure>
+          <figure class="review"><figcaption>Pazzesco</figcaption><blockquote>I burgers più buoni di Roma. Pane buonissimo e morbido, carne e materie prime di prima scelta, tutto fatto al momento. Anche le bowl sono buonissime, ottime idee per una cena light ma di qualità.</blockquote></figure>
+          <figure class="review"><figcaption>Finalmente!</figcaption><blockquote>Finalmente un posto sotto casa stupendo, cibo squisito, fresco e gustoso! Alla portata di tutti e per tutti!</blockquote></figure>
+          <figure class="review"><figcaption>Migliore hamburger mangiato a Roma</figcaption><blockquote>Non ho mai apprezzato le hamburgerie romane, ma questi panini mi hanno finalmente soddisfatta. Carne morbida, per niente secca, ben condita. Riordinerò sicuramente.</blockquote></figure>
+          <figure class="review"><figcaption>Ottimo</figcaption><blockquote>Davvero un'ottima idea! Cibo eccezionale e un piccolo spazio esterno molto carino. Gran rapporto qualità-prezzo e possibilità di asporto. Ci torno presto!</blockquote></figure>
+          <figure class="review"><figcaption>California e Mexico a Roma, eccezionale!</figcaption><blockquote>Dopo aver vissuto oltre 7 anni a San Diego, questi sono i migliori burritos, tacos e burgers mai provati. Complimenti per l'idea!</blockquote></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAVORA CON NOI -->
+    <section class="jobs" id="lavora" aria-labelledby="lavora-title">
+      <svg class="edge edge-top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120V60c220-60 460-60 720-10s500 50 720-10v80z"/></svg>
+      <div class="wrap jobs-inner">
+        <div class="jobs-copy">
+          <span class="sticker sticker-red tilt-l reveal-pop">Lavora con noi</span>
+          <h2 class="display h-xl outline reveal-lines" id="lavora-title">Unisciti <br>a noi!</h2>
+          <p class="lead reveal-up">Siamo alla ricerca di ragazzi e ragazze pronti a mettersi in gioco e con voglia di lavorare e crescere insieme, in un ambiente dinamico, giovane e in continua evoluzione.</p>
+          <h3 class="jobs-sub reveal-up">I requisiti</h3>
+          <ul class="checks reveal-up">
+            <li>Possibilità di lavorare anche nel fine settimana, nei giorni festivi e la sera</li>
+            <li>Puntualità, precisione e attenzione ai dettagli</li>
+            <li>Buone capacità di lavoro in squadra</li>
+            <li>Voglia di crescere insieme all'azienda, anche a lungo termine</li>
+          </ul>
+          <h3 class="jobs-sub reveal-up">Posizioni aperte</h3>
+          <ul class="positions reveal-up">
+            <li><span class="pos-place">Mazzini</span><span class="pos-role">Personale di sala</span></li>
+            <li><span class="pos-place">Mazzini</span><span class="pos-role">Rider per consegne</span></li>
+            <li><span class="pos-place">San Paolo</span><span class="pos-role">Personale di sala</span></li>
+          </ul>
+          <p class="reveal-up">Invia il tuo CV e il tuo numero di telefono specificando il locale preferito.</p>
+          <a class="pill pill-red pill-lg reveal-up" href="mailto:jobs@californiacookhouse.com?subject=Candidatura%20California%20Cookhouse">jobs@californiacookhouse.com</a>
+        </div>
+        <figure class="jobs-visual">
+          <img src="img/loc-mazzini-insegna.webp" width="1600" height="1200" alt="L'insegna California Cookhouse e la cucina a vista di Viale Mazzini" loading="lazy">
+          <img class="jobs-sticker" src="img/stamp-grass-fed.webp" width="900" height="574" alt="" loading="lazy">
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="footer">
+    <div class="wrap footer-top">
+      <nav class="footer-nav" aria-label="Link del sito">
+        <a href="#storia">Storia</a><a href="#menu">Menu</a><a href="#sedi">Sedi</a><a href="#ordina">Ordina</a><a href="#lavora">Lavora con noi</a>
+      </nav>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/californiacookhouse/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/californiacookhouse/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.tiktok.com/@californiacookhouse" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </div>
+    <div class="wrap footer-mid">
+      <p>Burgers / Poke Bowls / Tacos / Burritos · the real west coast food since 2018</p>
+      <p><a href="tel:+390642990124">06 42990124</a> · <a href="https://www.californiacookhouse.com" target="_blank" rel="noopener">californiacookhouse.com</a> · © <span id="year">2026</span> California Cookhouse</p>
+    </div>
+    <div class="footer-logo" id="footer-stage">
+      <span class="logo-mask logo-giant" role="img" aria-label="California Cookhouse"></span>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="vendor/lenis.min.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

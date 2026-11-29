@@ -50,3 +50,14 @@ Il browser aggiorna la posizione solo con l'app aperta: tenere lo schermo acceso
 ## Water Polo Manager
 
 Nella cartella `water-polo-manager/` c'è un gestionale di pallanuoto (React + TypeScript + Vite), indipendente da Manhunt. La versione compilata è in `public/pallanuoto/` e viene quindi pubblicata dal sito all'indirizzo `/pallanuoto/`. Per aggiornarla dopo una modifica: `cd water-polo-manager && npm install && npm run build:site`. Gli account e i salvataggi nel cloud del gioco usano la funzione `netlify/functions/pallanuoto.mts` (store Blobs `pallanuoto`, separato da quello di Manhunt). Dettagli nel [README del gioco](water-polo-manager/README.md).
+
+## California Cookhouse
+
+Sito statico per il ristorante California Cookhouse (Roma), pubblicato all'indirizzo `/california-cookhouse/`. Nessun build: HTML, CSS e JS in `public/california-cookhouse/`.
+
+- **Contenuti** solo da fonti verificate: sito ufficiale californiacookhouse.com (sedi, orari, delivery, lavora con noi, vegan, "la nostra carne", recensioni e valutazioni), menu ufficiale PDF di aprile 2026 (piatti, descrizioni, prezzi, extra, allergeni) e articoli di Puntarella Rossa, Effetto Food e Italia a Tavola (storia, fondatore, filosofia). Menu e sedi sono in `data.js`: per aggiornare un prezzo o un orario basta modificare lì.
+- **Immagini** dal sito ufficiale, dal menu (piatti scontornati dalle pagine del PDF) e dagli articoli di stampa, convertite in WebP in `img/`.
+- **Palette** dal brand: rosso `#d42027` (CSS del sito ufficiale e logo), verde `#00bb80` (sezione vegetariana), rosa `#f8b8e0` (Pulled Pork Mania), giallo `#f8b030` (murales dei locali).
+- **Font** (in `vendor/fonts`, licenza OFL): Fraunces per i titoli (come i titoli del menu), Poppins per i testi (come il sito ufficiale), Reenie Beanie per le note a mano (come la copertina del menu).
+- **Reference** di struttura e animazioni: Crav Burgers (Awwwards Site of the Day e Developer Award, giugno 2026): loader con il burger che si compone, titoli giganti, sticker, sezioni a onda, ingredienti in parallasse, foto a polaroid lungo un percorso, logo gigante nel footer con i piatti che cadono.
+- **Librerie** in `vendor/`: GSAP 3.15.1 + ScrollTrigger, Lenis 1.3.27. Con "riduci movimento" attivo il loader e le animazioni vengono saltati.
